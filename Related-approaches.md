@@ -8,6 +8,8 @@ Note that none of this implies that these approaches are *bad* approaches. It si
 
 * Generation of the SDF is very expensive, typically much more expensive than just rendering the path on CPU in the first place.
 
+* Requires slow generation of mipmaps to handle zooming out correctly.
+
 ### Single-channel SDFs
 
 * Edges become rounded when zooming in.
