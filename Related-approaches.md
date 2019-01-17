@@ -86,6 +86,16 @@ Example: Pathfinder 2.
 
 * No self-intersecting paths.
 
+## Stencil-and-cover
+
+Example: `NV_path_rendering`.
+
+* Inherits antialiasing quality problems of tessellation.
+
+* Lots of overdraw.
+
+* Switching between stencil and cover phases and clearing stencil are expensive.
+
 ## Summed area tables
 
 Example: Pathfinder 1 (GPU), `font-rs` (CPU).
