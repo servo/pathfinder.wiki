@@ -10,7 +10,13 @@ This page categorizes GPUs that have been successful and unsuccessful in running
 
 ## Not working
 
-* macOS, AMD GCN 4 (Radeon Pro 560), MacBook Pro
+* macOS, AMD GCN 4
+
+   - Examples of affected systems:
+
+       - Radeon Pro 560, MacBook Pro
+
+       - Radeon R9 M390, iMac 27" Late 2015
 
   - Severe performance issues.
 
