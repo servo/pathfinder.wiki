@@ -23,3 +23,7 @@ This page categorizes GPUs that have been successful and unsuccessful in running
   - Severe performance issues.
 
   - Potential solution: Use Metal.
+
+* Windows (10), VMware Fusion (10.1, macOS host)
+
+  - Crashes VMware.
